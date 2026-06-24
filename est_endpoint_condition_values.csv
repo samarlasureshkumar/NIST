@@ -1,0 +1,8 @@
+condition,mean_correct,mean_wrong,observed_gap,z_score,p_value
+Clean,0.6176,0.6793,0.0617,6.76,0.001
+"Amplitude
+γ=0.20",0.6045,0.6908,0.0863,14.02,0.001
+"Depolarizing
+γ=0.20",0.5911,0.6733,0.0821,12.33,0.001
+"Phase
+γ=0.20",0.6176,0.6792,0.0616,6.75,0.001

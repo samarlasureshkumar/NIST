@@ -1,0 +1,4 @@
+measure,mean_correct,mean_wrong,observed_gap,z_score,p_value
+Shannon,0.6176,0.6793,0.0617,6.76,0.001
+Min-entropy,0.2136,0.2688,0.0552,6.23,0.001
+Collision,0.3873,0.4534,0.0661,6.36,0.001
